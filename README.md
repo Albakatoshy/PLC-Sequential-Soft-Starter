@@ -5,6 +5,10 @@ This project contains the logic and control programming for an advanced Sequenti
 
 The core control logic is engineered as a robust state machine within the main program cycle (OB1), integrating strict timing intervals, comprehensive safety interlocks, and maintenance functionalities.
 
+## 🎥 Project Simulation & Demo
+To see the PLC logic in action, watch the system simulation:
+* **[▶️ Watch the SIMATIC Simulation Video](https://drive.google.com/file/d/1BaZT_OI3DVMJ8i1In9rBP0h85les3fXZ/view?usp=drive_link)**
+
 ## ⚙️ System Architecture
 The system operates sequentially through four distinct phases (**M1, M2, M3, M4**). Each phase utilizes a structured, 3-step state machine:
 1. **Decide:** System evaluates preconditions and safety interlocks before proceeding.
@@ -26,7 +30,6 @@ The system operates sequentially through four distinct phases (**M1, M2, M3, M4*
 ## 📂 Repository Structure
 ```text
 ├── docs/
-│   ├── network_logic_diagrams.pdf    # PLC network and block logic documentation
-│   └── state_machine_flowchart.png   # (Optional) Visual map of the M1-M4 sequence
+│   └── network_logic_diagrams.pdf    # PLC network and block logic documentation
 ├── src/                              # Step 7 / TIA Portal project files
 └── README.md
